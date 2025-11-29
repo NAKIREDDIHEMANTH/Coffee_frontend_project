@@ -1,0 +1,49 @@
+/* CSS PROPERTIES OF ABOUT US */
+
+body{
+    background-image: url(img/bg.png);
+}
+#home{
+    border: 2px solid rgb(240, 231, 213);
+    background-color: rgb(55, 58, 54);
+    
+    border-radius: 10px;
+}
+#img5{
+    width: 500px;
+    border-radius: 20px;
+
+
+ }
+ #title{
+    color: lightgrey;
+    font-size: 40px;
+    font-family:'Courier New', Courier, monospace ;
+ }
+#content{
+    color: rgba(216, 194, 194, 0.897);
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+ #flex1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-top: 200px;
+ }
+ #learn{
+    background-color: rgb(20, 18, 3);
+    border: 2px solid rgb(51, 51, 49);
+    border-radius: 10px;
+    font-family:cursive;
+    font-weight: 500;
+    color:rgb(134, 212, 33);
+    padding: 7px;
+    text-decoration: none;
+
+ }
+#learn:hover{
+    color: aliceblue;
+    background-color: chocolate;
+    filter:blur(1px)
+}

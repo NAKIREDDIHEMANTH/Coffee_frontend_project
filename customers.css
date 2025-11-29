@@ -1,0 +1,70 @@
+body{
+    background-image: url(img/bg.png);
+}
+#title{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    font-size: 60px;
+    color: rgb(174, 181, 187);
+    text-align: center;
+}
+.flex1{
+    border: 2px solid gray;
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+    
+}
+.flex2{
+    border: 2px solid gray;
+    background-color: rgb(230, 229, 224);
+    
+    
+    font-size: 7px;
+    width: 400px;
+    height: 300px;
+    border-radius: 10px;
+    margin: 20px;
+    
+}
+.img1{
+    width: 120px;
+    height: 100px;
+    border-radius: 90px;
+    margin-left:120px ;
+}
+.flex3{
+    display: flex;
+    flex-direction: row;
+    margin-left: 110px;
+    
+}
+#name{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 1000;
+    text-align: center;
+    color: rgb(92, 105, 116);
+}
+.content{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 13px;
+    font-weight: bold;
+    color: rgb(55, 50, 50);
+
+}
+
+.flex5{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+
+}
+.topic{
+    color: white;
+    list-style-type: none;
+    font-family: 'Courier New', Courier, monospace;
+    
+}
+.flex5{
+    
+}
